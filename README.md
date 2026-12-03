@@ -1,29 +1,33 @@
 <div align="center">
 
-<img src="assets/readme/banner.svg" alt="MONÓLITO, arquitetura feita para permanecer" width="100%" />
+<img src=".github/readme/banner.svg" alt="MONÓLITO: arquitetura feita para permanecer" width="100%">
 
-<br />
-<br />
+<br>
 
-<a href="https://monolito-three.vercel.app"><img src="https://img.shields.io/badge/ver_ao_vivo-monolito--three.vercel.app-f0a35e?style=for-the-badge&labelColor=1a1714" alt="Ver ao vivo" /></a>
-<img src="https://img.shields.io/badge/three.js-r160-f5f1ea?style=for-the-badge&logo=threedotjs&logoColor=f5f1ea&labelColor=1a1714" alt="three.js r160" />
-<img src="https://img.shields.io/badge/GSAP-3.12-f0a35e?style=for-the-badge&logo=greensock&logoColor=f0a35e&labelColor=1a1714" alt="GSAP 3.12" />
-<img src="https://img.shields.io/badge/Blender-5.2-e87d0d?style=for-the-badge&logo=blender&logoColor=e87d0d&labelColor=1a1714" alt="Blender 5.2" />
-<img src="https://img.shields.io/badge/build-zero-a39a8f?style=for-the-badge&labelColor=1a1714" alt="Sem build" />
+<p>Um estúdio de arquitetura fictício contado como <b>uma única cena 3D que a rolagem atravessa</b>: o monólito se abre, a câmera entra por um corredor de luz e chega a quatro projetos em escala real.</p>
 
-<br />
+<a href="https://monolito-three.vercel.app"><img src="https://img.shields.io/badge/ver_ao_vivo-monolito--three.vercel.app-f0a35e?style=for-the-badge&labelColor=0b0b0c" alt="Ver o site ao vivo"></a>
+
+<img src="https://img.shields.io/badge/three.js-r160-1a1a1c?style=for-the-badge&labelColor=0b0b0c&logo=threedotjs&logoColor=f0a35e" alt="three.js r160">
+<img src="https://img.shields.io/badge/GSAP-3.12-1a1a1c?style=for-the-badge&labelColor=0b0b0c&logo=greensock&logoColor=f0a35e" alt="GSAP 3.12">
+<img src="https://img.shields.io/badge/Blender-5.2-1a1a1c?style=for-the-badge&labelColor=0b0b0c&logo=blender&logoColor=f0a35e" alt="Blender 5.2">
+<img src="https://img.shields.io/badge/Sem_build-1a1a1c?style=for-the-badge" alt="Sem build">
+
+<br>
 
 <sub>
 
-**[A ideia](#-a-ideia)** &nbsp;◆&nbsp; **[A jornada](#-a-jornada)** &nbsp;◆&nbsp; **[Os projetos](#-os-projetos)** &nbsp;◆&nbsp; **[Por dentro](#-por-dentro)** &nbsp;◆&nbsp; **[Rodando](#-rodando-localmente)** &nbsp;◆&nbsp; **[Créditos](#-créditos)**
+**[A ideia](#-a-ideia)** &nbsp;·&nbsp; **[A jornada](#-a-jornada)** &nbsp;·&nbsp; **[Os projetos](#-os-projetos)** &nbsp;·&nbsp; **[Por dentro](#-por-dentro)** &nbsp;·&nbsp; **[Rodando localmente](#-rodando-localmente)** &nbsp;·&nbsp; **[Créditos](#-créditos)**
 
 </sub>
 
 </div>
 
-<br />
+<br>
 
-<a href="https://monolito-three.vercel.app"><img src="assets/readme/hero.webp" alt="Hero do MONÓLITO: um monólito de pedra escura no deserto ao entardecer, com o sol atrás e uma sombra longa" width="100%" /></a>
+<a href="https://monolito-three.vercel.app"><img src="assets/readme/hero.webp" alt="Hero do Monólito: um monólito de pedra no deserto ao entardecer" width="100%"></a>
+
+<br>
 
 ## ◆ A ideia
 
@@ -148,4 +152,14 @@ O processo de realismo, com notas, capturas de antes e depois e números de dese
 
 <div align="center">
 <sub>Projeto conceito de portfólio por <a href="https://github.com/gabrielnovaesdev">Gabriel Novaes</a>. O estúdio, os projetos e os textos são fictícios.</sub>
+</div>
+
+<br>
+
+---
+
+<div align="center">
+
+<sub>Feito por <a href="https://github.com/gabrielnovaesdev"><b>Gabriel Novaes</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/gabrielnovaesdev">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gb__novaes/">Instagram</a> &nbsp;·&nbsp; <a href="https://gabrielnovaesdev.github.io/portfolio/">Portfólio</a></sub>
+
 </div>
