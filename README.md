@@ -146,8 +146,6 @@ Depois é só abrir `http://localhost:5175`. O deploy é na Vercel, sem configur
 - **Fonte:** [Inter Tight](https://fonts.google.com/specimen/Inter+Tight).
 - **Modelos da Casa Duna e da Capela:** gerados no [Blender](https://www.blender.org) 5.2 pelos scripts em `blender/`.
 
-O processo de realismo, com notas, capturas de antes e depois e números de desempenho, está em [`RELATORIO-REALISMO.md`](RELATORIO-REALISMO.md).
-
 <br />
 
 <div align="center">
@@ -160,6 +158,6 @@ O processo de realismo, com notas, capturas de antes e depois e números de dese
 
 <div align="center">
 
-<sub>Feito por <a href="https://github.com/gabrielnovaesdev"><b>Gabriel Novaes</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/gabrielnovaesdev">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gb__novaes/">Instagram</a> &nbsp;·&nbsp; <a href="https://gabrielnovaesdev.github.io/portfolio/">Portfólio</a></sub>
+<sub>Feito por <a href="https://github.com/gabrielnovaesdev"><b>Gabriel Novaes</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/gabrielnovaesdev">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gb__novaes/">Instagram</a> &nbsp;·&nbsp; <a href="https://gabrielnovaesdev.vercel.app/">Portfólio</a></sub>
 
 </div>
